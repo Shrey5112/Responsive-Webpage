@@ -1,0 +1,487 @@
+{/* <div className="flex flex-wrap gap-4 justify-center px-4 py-2">
+            <div className="bg-gray-400 p-4 rounded-2xl w-full sm:w-[48%] md:w-[31%] lg:w-[23%] xl:w-[19%] min-w-[280px]">
+              <div className="mb-1 pl-2 text-lg font-semibold">To Do</div>
+              <img src={photo} alt="" className="w-full" />
+              <div className="bg-white p-4 mb-2 rounded-b-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 mb-2"></div>
+                <p className="text-sm md:text-base mb-2">
+                  Create offer email notification
+                </p>
+                <div className="flex gap-2 items-center">
+                  <FiAlignLeft />
+                  <div className="flex items-center gap-1">
+                    <AiOutlinePaperClip />
+                    <span>3</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-white p-4 pt-1.5 mt-1 rounded-md mb-2">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 items-center">
+                  <FiAlignLeft />
+                  <div className="flex flex-row items-center">
+                    <AiOutlinePaperClip />
+                    <span>1</span>
+                  </div>
+                </div>
+              </div>
+
+              <img src={photo} alt="" className="w-full" />
+              <div className="bg-white p-4 mb-2 rounded-b-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 items-center">
+                  <FiAlignLeft />
+                  <div className="flex flex-row items-center">
+                    <AiOutlinePaperClip />
+                    <span>3</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-gray-400 p-4 rounded-2xl w-full sm:w-[48%] md:w-[31%] lg:w-[23%] xl:w-[19%] min-w-[280px]">
+              <div className="mb-1 pl-2">Research</div>
+              <div className="bg-white p-4 pt-1.5 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-yellow-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between pt-1.5 items-center">
+                  <div className="flex flex-row gap-1 items-center">
+                    <FaRegClock />
+                    <span>Feb 20</span>
+                    <FiAlignLeft className="" />
+                    <div className="flex flex-row items-center">
+                      <BiMessageRounded />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div className="flex flex-row gap-2">
+                    <FaRegCircleUser />
+                    <FaRegCircleUser />
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <img src={photo} alt="" className="w-full" />
+              <div className="bg-white p-4 mb-2 rounded-b-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mt-1 rounded-md mb-2">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-gray-400 p-4 rounded-2xl w-full sm:w-[48%] md:w-[31%] lg:w-[23%] xl:w-[19%] min-w-[280px]">
+              <div className="mb-1 pl-2">In Progress</div>
+              <img src={photo} alt="" className="w-full" />
+              <div className="bg-white p-4 pt-1.5 mb-2 rounded-b-md">
+                <div className="w-1/4 h-3 rounded-full bg-yellow-300 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mt-1 rounded-md mb-2">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div className="flex gap-1.5">
+                    <FaRegCircleUser />
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-gray-400 p-4 rounded-2xl w-full sm:w-[48%] md:w-[31%] lg:w-[23%] xl:w-[19%] min-w-[280px]">
+              <div className="mb-1 pl-2">Review</div>
+
+              <div className="bg-white p-4 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-yellow-300 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mt-1 rounded-md mb-2">
+                <div className="w-1/4 h-3 rounded-full bg-yellow-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <img src={photo} alt="" className="w-full" />
+              <div className="bg-white p-4 pt-1.5 mb-2 rounded-b-md">
+                <div className="w-1/4 h-3 rounded-full bg-yellow-300 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-gray-400 p-4 rounded-2xl w-full sm:w-[48%] md:w-[31%] lg:w-[23%] xl:w-[19%] min-w-[280px]">
+              <div className="mb-1 pl-2">Completed</div>
+              <div className="bg-white p-4 pt-1.5 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-yellow-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 mt-1 rounded-md mb-2">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <img src={photo} alt="" className="w-full" />
+              <div className="bg-white p-4 pt-1.5 mb-2 rounded-b-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 pt-1.5 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-green-500 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div className="flex gap-1.5">
+                    <FaRegCircleUser />
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+              <div className="bg-white p-4 pt-1.5 mb-2 rounded-md">
+                <div className="w-1/4 h-3 rounded-full bg-yellow-300 pt-2 mt-2"></div>
+                <p>Create offer email notification</p>
+                <div className="flex gap-2 justify-between items-center">
+                  <div className="flex gap-1.5 items-center">
+                    <FiAlignLeft />
+                    <div className="flex flex-row items-center">
+                      <AiOutlinePaperClip />
+                      <span>3</span>
+                    </div>
+                  </div>
+                  <div>
+                    <FaRegCircleUser />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div> */}
+
+
+          // import React, { useState } from "react";
+// import {
+//   DndContext,
+//   useDraggable,
+//   useDroppable,
+//   closestCenter,
+// } from "@dnd-kit/core";
+// import { FiAlignLeft } from "react-icons/fi";
+// import { AiOutlinePaperClip } from "react-icons/ai";
+
+// // 🟦 DraggableCard Component
+// const DraggableCard = ({ id, item }) => {
+//   const { attributes, listeners, setNodeRef, transform, transition } = useDraggable({ id });
+
+//   const style = {
+//     transform: transform ? `translate(${transform.x}px, ${transform.y}px)` : undefined,
+//     transition,
+//   };
+
+//   return (
+//     <div
+//       ref={setNodeRef}
+//       {...listeners}
+//       {...attributes}
+//       style={style}
+//       className="bg-white p-4 rounded-md shadow-md mb-3 cursor-grab"
+//     >
+//       <img src={item.image} alt="" className="w-full rounded-md mb-2" />
+//       <p className="text-sm font-medium mb-1">
+//         {item.description || "Create offer email notification"}
+//       </p>
+//       <div className="flex gap-2 items-center text-gray-600 text-sm">
+//         <FiAlignLeft />
+//         <AiOutlinePaperClip />
+//         <span>{item.attachments || 0}</span>
+//       </div>
+//     </div>
+//   );
+// };
+
+// // 🟨 DroppableColumn Component
+// const DroppableColumn = ({ id, title, children }) => {
+//   const { setNodeRef, isOver } = useDroppable({ id });
+
+//   return (
+//     <div
+//       ref={setNodeRef}
+//       className={`p-4 rounded-lg w-full sm:w-[48%] md:w-[31%] lg:w-[23%] xl:w-[19%] min-w-[280px] transition-colors ${
+//         isOver ? "bg-blue-100" : "bg-gray-100"
+//       }`}
+//     >
+//       <h2 className="text-xl font-bold capitalize mb-2">{title}</h2>
+//       {children}
+//     </div>
+//   );
+// };
+
+// // 🟥 Main CardsComponent
+// const CardsComponent = ({ initialColumns }) => {
+//   const [columns, setColumns] = useState(initialColumns);
+
+//   const handleDragEnd = (event) => {
+//     const { active, over } = event;
+//     if (!over || active.id === over.id) return;
+
+//     const sourceColumnId = Object.keys(columns).find((key) =>
+//       columns[key].some((card) => card.id === active.id)
+//     );
+//     const destinationColumnId = over.id;
+
+//     if (!sourceColumnId || !destinationColumnId) return;
+
+//     const activeCard = columns[sourceColumnId].find(
+//       (card) => card.id === active.id
+//     );
+
+//     setColumns((prev) => {
+//       const newSource = prev[sourceColumnId].filter(
+//         (card) => card.id !== active.id
+//       );
+//       const newDestination = [activeCard, ...prev[destinationColumnId]];
+
+//       return {
+//         ...prev,
+//         [sourceColumnId]: newSource,
+//         [destinationColumnId]: newDestination,
+//       };
+//     });
+//   };
+
+//   return (
+//     <DndContext collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
+//       <div className="flex flex-wrap gap-4">
+//         {Object.entries(columns).map(([columnId, cards]) => (
+//           <DroppableColumn
+//             key={columnId}
+//             id={columnId}
+//             title={cards[0]?.title || columnId}
+//           >
+//             {cards.map((card) => (
+//               <DraggableCard key={card.id} id={card.id} item={card} />
+//             ))}
+//           </DroppableColumn>
+//         ))}
+//       </div>
+//     </DndContext>
+//   );
+// };
+
+// export default CardsComponent;
